@@ -121,7 +121,7 @@ Advice drawn from [computer-engineer](https://github.com/computer-engineer/White
 ## ❓ FAQ
 
 **Is this official OffSec material?**
-No. It is a community guide, not affiliated with or endorsed by OffSec. It contains no course or exam content.
+No. It is a community guide, not affiliated with or endorsed by OffSec. It lists module and exercise titles for tracking, but no course material or exam content.
 
 **Is it enough to pass?**
 No guide is. Use it alongside the official course and put the time into the labs.
