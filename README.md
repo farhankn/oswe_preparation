@@ -22,11 +22,11 @@ study path, checklists, reading lists, practice labs and exploit script starters
 
 ## ✨ Why use this guide
 
-- **A path, not just a link dump.** Prerequisites, foundations, course, practice, exam.
-- **Trackable.** A module and exercise checklist you can tick off in your own fork.
-- **Hands-on.** An exploit skeleton and a callback server ready to adapt.
-- **White-box first.** A source review workflow and search patterns for risky code.
-- **Credited.** Community sources are named in [CREDITS.md](CREDITS.md).
+- **Explanations, not just links.** A [study guide](guide.md) covers each vulnerability class with made-up examples.
+- **A path.** Prerequisites, foundations, course, practice, exam.
+- **Trackable.** A skills checklist you can tick off in your own fork.
+- **Hands-on.** Third-party practice apps and starter scripts.
+- **Policy-aware.** No course material or lab solutions. See the [content policy](POLICY.md).
 
 ## 🚀 Quick start
 
@@ -53,15 +53,14 @@ git clone https://github.com/bmdyy/tudo.git && cd tudo && docker compose up -d
 
 | | Page | What you get |
 |---|---|---|
-| ✅ | [Syllabus checklist](syllabus.md) | Modules, exercises and Extra Miles to tick off |
-| 📖 | [Reading list](reading.md) | Articles, papers and videos by vulnerability class |
-| 🧬 | [Deserialization](deserialization.md) | Java, .NET, PHP and Node.js |
+| 🎓 | [Study guide](guide.md) | Vulnerability classes explained: what to look for, how to fix, where to practise |
+| ✅ | [Skills checklist](syllabus.md) | Self-assessment to tick off |
 | 🔍 | [Code review cheat sheet](code-review.md) | Workflow, dangerous sinks, `grep` patterns, query logging |
-| 🐍 | [Code snippets](code-snippets.md) | Threaded extraction, HTTPS server, shell upgrade |
-| 🧪 | [Practice labs](practice-labs.md) | Vulnerable apps, VMs and exploit references |
-| 🧰 | [Resources and 12-week plan](resources.md) | Official links, labs by topic, tools, schedule |
-| 🖥️ | [HTB and VulnHub notes](vulhub-htb-machines.md) | Which machines need source review |
-| ⚙️ | [Scripts](scripts/) | [Exploit skeleton](scripts/exploit_template.py) and [callback server](scripts/callback_server.py) |
+| 📖 | [Reading list](reading.md) | Articles, papers and videos by topic |
+| 🧪 | [Practice labs](practice-labs.md) | Vulnerable apps and VMs |
+| 🧰 | [Resources and 12-week plan](resources.md) | Official pages, tools, schedule |
+| 🐍 | [Code snippets](code-snippets.md) and [scripts](scripts/) | Generic exploit skeleton, callback server, helpers |
+| 🛡️ | [Content policy](POLICY.md) | What can and cannot be shared here |
 
 ## 🧠 Topics covered
 
@@ -79,14 +78,12 @@ flowchart LR
 | Step | What to do |
 |---|---|
 | **1. Prerequisites** | Read and write code (ideally some PHP, Java, C#, JavaScript). Know Linux, a web proxy, SQL, regex and Python |
-| **2. Foundations** | Work through the [reading list](reading.md) with [PortSwigger Web Security Academy](https://portswigger.net/web-security/all-labs) |
+| **2. Foundations** | Work through the [study guide](guide.md) and [reading list](reading.md) with [PortSwigger Web Security Academy](https://portswigger.net/web-security/all-labs) |
 | **3. Course and labs** | First pass: videos, notes, main exercises. Second pass: all exercises and Extra Miles, with your own tooling |
 | **4. White-box practice** | Chain a full exploit on [TUDO](https://github.com/bmdyy/tudo), then try more [practice labs](practice-labs.md) |
 | **5. Exam** | Use the strategy and checklist below |
 
-Prerequisites draw on [shreyaschavhan](https://github.com/shreyaschavhan/oswe-awae-pre-preperation-plan-and-notes)
-and [M507](https://github.com/M507/AWAE-Preparation); the two-pass approach is from
-[deletehead](https://github.com/deletehead/awae_oswe_prep).
+Prerequisites draw on shreyaschavhan's preparation plan and [M507](https://github.com/M507/AWAE-Preparation).
 
 ## 💡 Exam strategy
 
@@ -94,7 +91,7 @@ From [z-r0crypt](https://z-r0crypt.github.io/posts/2020-01-22-oswe-awae-prep/), 
 
 - Finding bugs means reading code, so get fast at PHP, Java and .NET before registering.
 - Every exploit should run from unauthenticated to RCE in one script.
-- Do each lab machine twice: once to understand it, once to automate it.
+- Practise twice: once to understand a bug, once to automate it.
 - Plan to sleep during the exam.
 
 ## 📝 Exam checklist
@@ -121,7 +118,7 @@ Advice drawn from [computer-engineer](https://github.com/computer-engineer/White
 ## ❓ FAQ
 
 **Is this official OffSec material?**
-No. It is a community guide, not affiliated with or endorsed by OffSec. It lists module and exercise titles for tracking, but no course material or exam content.
+No. It is a community guide, not affiliated with or endorsed by OffSec. It aims to contain no course material, lab solutions or exam content. See the [content policy](POLICY.md).
 
 **Is it enough to pass?**
 No guide is. Use it alongside the official course and put the time into the labs.
@@ -138,7 +135,7 @@ Contributions are welcome:
 3. Credit the original author.
 4. Open a pull request.
 
-Please don't submit official course material or exam content.
+Read the [content policy](POLICY.md) first: no course material, lab solutions or exam content.
 
 ## ⚠️ Disclaimer
 
