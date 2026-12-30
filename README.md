@@ -13,6 +13,7 @@ and the OSWE exam, merged from community resources. See [CREDITS.md](CREDITS.md)
 | [code-review.md](code-review.md) | White-box review workflow and sinks |
 | [code-snippets.md](code-snippets.md) | Exploit scripts and shell handling |
 | [practice-labs.md](practice-labs.md) | Vulnerable apps, VMs and exploit references |
+| [resources.md](resources.md) | Official links, topic labs, tools and a 12-week plan |
 | [vulhub-htb-machines.md](vulhub-htb-machines.md) | HackTheBox and VulnHub notes |
 
 ## Study path

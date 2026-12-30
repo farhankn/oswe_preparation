@@ -25,6 +25,12 @@ Repositories checked on 2026-12-30.
 | [timip/OSWE](https://github.com/timip/OSWE) | timip | Per-module references | None found |
 | [piyush-saurabh/oswe](https://github.com/piyush-saurabh/oswe) | piyush-saurabh | JavaScript notes | None found |
 
+## Added tools and practice apps
+
+Linked from [resources.md](resources.md), each owned by its repository's authors:
+bmdyy, WebGoat, juice-shop, digininja, adeyosemanputra, globocom, agarwal-prakhar, NickstaDB,
+frohoff, pwntester, ambionics, icsharpcode, dnSpyEx, java-decompiler, semgrep and OWASP.
+
 ## Articles and other pages
 
 These could not be opened when the guide was updated, so they are linked but not reviewed.
