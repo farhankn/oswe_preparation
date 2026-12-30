@@ -1,12 +1,6 @@
-# oswe_preparation
-
 # Advanced Web Attacks & Exploitation
 
-All efforts for the AWAE course and preparation for the Offensive Security Web Expert (OSWE) exam.
-
-## Study Strategy
-
-
+Checklist format after [deletehead/awae_oswe_prep](https://github.com/deletehead/awae_oswe_prep).
 
 ## Course Completion
 Taken from publicly-available syllabus.
@@ -125,3 +119,12 @@ Taken from publicly-available syllabus.
    * [ ] 11.7.5.1 Exercise - Test cmd injection
    * [ ] 11.7.6.1 Exercise - Get a meterpreter shell
    * [ ] 10.7.7 Extra Mile - Get RCE via administrator session
+
+## Modules added in later course versions
+
+As listed by [shreyaschavhan](https://github.com/shreyaschavhan/oswe-awae-pre-preperation-plan-and-notes)
+and [Xcatolin](https://github.com/Xcatolin/OSWE-Prep). Compare with the current official syllabus.
+
+ * [ ] Concord authentication bypass to RCE
+ * [ ] Server-side request forgery
+ * [ ] Guacamole Lite prototype pollution

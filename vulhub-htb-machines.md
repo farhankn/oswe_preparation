@@ -1,3 +1,5 @@
+Notes from [klezvirus: HTB and VulnHub, an OSWE approach](https://klezvirus.github.io/Misc/HTB-VH-OSWE/).
+
 # HTB
 
     FALAFEL AND POPCORN
