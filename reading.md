@@ -1,259 +1,96 @@
-# Advanced Web Attacks & Exploitation
+# Reading List
 
-Based largely on [M507/AWAE-Preparation](https://github.com/M507/AWAE-Preparation). See [CREDITS.md](CREDITS.md).
+One list, grouped by topic. Read the matching section of the [study guide](guide.md) first.
+Compiled from [M507](https://github.com/M507/AWAE-Preparation), [snoopysecurity](https://github.com/snoopysecurity/OSWE-Prep),
+[saunders-jake](https://github.com/saunders-jake/oswe-resources) and [z-r0crypt](https://z-r0crypt.github.io/posts/2020-01-22-oswe-awae-prep/).
+Many articles are old, and not every link has been tested.
 
-## To Read
+## Source code review
+- [PentesterLab: code review](https://pentesterlab.com/exercises/codereview/course)
+- [Secure Coding Dojo](https://trendmicro.github.io/SecureCodingDojo/codereview101/)
+- [Hacker101: source code review](https://www.hacker101.com/sessions/source_review.html)
+- [Static code analysis write-ups](https://shells.systems/category/static-code-analysis/)
+- [Video: bug hunting with static analysis](https://www.youtube.com/watch?v=Sb011qfbMkQ)
+- [mr_me's research blog](https://srcincite.io/blog/)
+- [Sonar research blog](https://www.sonarsource.com/blog/)
 
-## Cross-Site Scripting:
-  * [ ] https://xhr.spec.whatwg.org/
+## Authentication, sessions and access control
+- [OWASP: forgot password](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html)
+- [Testing password reset functions](http://imranparay.blogspot.com/2018/09/testing-password-reset-functionalities.html)
+- [Weak reset tokens leading to mass takeover](https://blog.appsecco.com/mass-account-pwning-or-how-we-hacked-multiple-user-accounts-using-weak-reset-tokens-for-passwords-c2d6c0831377)
+- [Testing horizontal and vertical authorization](https://pentest.blog/how-to-test-horizontal-vertical-authorization-issues-in-web-application/)
+- [Hijacking sessions with socat](https://popped.io/hijacking-sessions-using-socat/)
 
+## XSS, CSRF and WebSockets
+- [PortSwigger: XSS](https://portswigger.net/web-security/cross-site-scripting)
+- [Persistent XSS](https://www.acunetix.com/blog/articles/persistent-xss/)
+- [XMLHttpRequest standard](https://xhr.spec.whatwg.org/)
+- [OWASP: CSRF prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)
+- [PortSwigger: WebSockets](https://portswigger.net/web-security/websockets)
+- [Cross-site WebSocket hijacking](https://www.notsosecure.com/how-cross-site-websocket-hijacking-could-lead-to-full-session-compromise/)
+- [Video: hacking with WebSockets](https://www.youtube.com/watch?v=-ALjHUqSz_Y)
 
-## Session Hijacking
-  * [ ] https://popped.io/hijacking-sessions-using-socat/
-  * [ ] https://pentesterlab.com/exercises/xss_and_mysql_file/course
+## SQL injection
+- [PortSwigger cheat sheet](https://portswigger.net/web-security/sql-injection/cheat-sheet)
+- [PentestMonkey cheat sheets](http://pentestmonkey.net/category/cheat-sheet/sql-injection)
+- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SQL%20Injection)
+- [Blind SQL injection](https://www.acunetix.com/websitesecurity/blind-sql-injection/)
+- [PostgreSQL injection techniques](https://pulsesecurity.co.nz/articles/postgres-sqli)
+- [Paper: PostgreSQL injection](https://www.infigo.hr/files/INFIGO-TD-2009-04_PostgreSQL_injection_ENG.pdf)
+- [Having fun with PostgreSQL](http://www.leidecker.info/pgshell/Having_Fun_With_PostgreSQL.txt)
+- [Blind PostgreSQL injection tutorial](https://dotcppfile.wordpress.com/2014/07/12/blind-postgresql-sql-injection-tutorial/)
+- [SQL injection to RCE on MSSQL](https://medium.com/@notsoshant/a-not-so-blind-rce-with-sql-injection-13838026331e)
 
+## File upload
+- [Paper: upload restriction bypasses](https://www.exploit-db.com/docs/english/45074-file-upload-restrictions-bypass.pdf)
+- [PortSwigger: file upload](https://portswigger.net/web-security/file-upload)
 
-## Persistent Cross-Site Scripting
-  * [ ] https://www.acunetix.com/blog/articles/persistent-xss/
-  * [ ] https://portswigger.net/web-security/cross-site-scripting
+## PHP type juggling
+- [PHP comparison tables](https://www.php.net/manual/en/types.comparisons.php)
+- [OWASP: PHP magic tricks](https://owasp.org/www-pdf-archive/PHPMagicTricks-TypeJuggling.pdf)
+- [Introduction to type juggling](https://medium.com/@Q2hpY2tlblB3bnk/php-type-juggling-c34a10630b10)
+- [Type juggling, object injection and SQL injection](https://foxglovesecurity.com/2017/02/07/type-juggling-and-php-object-injection-and-sqli-oh-my/)
+- [Magic hashes](https://github.com/spaze/hashes)
 
+## Deserialization: general
+- [OWASP cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html)
+- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Insecure%20Deserialization)
+- [Paper: deserialization vulnerabilities](https://www.exploit-db.com/docs/english/44756-deserialization-vulnerability.pdf)
+- [Serialization: a hidden threat](https://klezvirus.github.io/posts/Serialization-A-hidden-threat/)
 
-## Cross-Site Request Forgery
-  * [ ] https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
+## Deserialization: Java
+- [Understanding and practising Java deserialization](https://diablohorn.com/2017/09/09/understanding-practicing-java-deserialization-exploits/)
+- [Understanding Java deserialization](https://nytrosecurity.com/2018/05/30/understanding-java-deserialization/)
+- [Blind Java deserialization](https://www.n00py.io/2017/11/exploiting-blind-java-deserialization-with-burp-and-ysoserial/)
+- [Java Deserialization Cheat Sheet](https://github.com/GrrrDog/Java-Deserialization-Cheat-Sheet)
+- [Video: Matthias Kaiser on Java deserialization](https://www.youtube.com/watch?v=VviY3O-euVQ)
 
+## Deserialization: .NET
+- [Paper: Are you my type?](https://media.blackhat.com/bh-us-12/Briefings/Forshaw/BH_US_12_Forshaw_Are_You_My_Type_WP.pdf)
+- [Paper: Friday the 13th, JSON attacks](https://www.blackhat.com/docs/us-17/thursday/us-17-Munoz-Friday-The-13th-JSON-Attacks-wp.pdf)
+- [Video: attacking .NET serialization](https://www.youtube.com/watch?v=eDfGpu3iE4Q)
+- [NCC Group whitepaper](https://www.nccgroup.trust/globalassets/our-research/uk/images/whitepaper-new.pdf)
+- [ViewState deserialization](https://soroush.secproject.com/blog/2019/04/exploiting-deserialisation-in-asp-net-via-viewstate/)
 
-* [ ] XSS and MySQL
-  * [ ] https://www.vulnhub.com/entry/pentester-lab-xss-and-mysql-file,66/
+## Deserialization: PHP and Node.js
+- [What is PHP object injection](https://blog.ripstech.com/2018/php-object-injection/)
+- [Phar deserialization](https://medium.com/@knownsec404team/extend-the-attack-surface-of-php-deserialization-vulnerability-via-phar-d6455c6a1066)
+- [Video: PHP object injection](https://www.youtube.com/watch?v=HaW15aMzBUM)
+- [Video: Phar files](https://www.youtube.com/watch?v=fHZKSCMWqF4)
+- [Node.js deserialization](https://opsecx.com/index.php/2017/02/08/exploiting-node-js-deserialization-bug-for-remote-code-execution/)
 
+## JavaScript and Node.js
+- [Server-side JavaScript injection](https://ckarande.gitbooks.io/owasp-nodegoat-tutorial/content/tutorial/a1_-_server_side_js_injection.html)
+- [Why setTimeout with strings is eval](https://idiallo.com/javascript/settimeout-and-setinterval-and-setevil)
+- [Escaping Node.js sandboxes](https://blog.netspi.com/escape-nodejs-sandboxes/)
+- [Remote debugging Node.js in VS Code](https://maikthulhu.github.io/2019-05-17-remote-debugging-node-vscode/)
+- [Node.js security course](https://github.com/ajinabraham/Node.Js-Security-Course)
+- [PortSwigger: prototype pollution path](https://portswigger.net/web-security/learning-paths/prototype-pollution)
 
-## Bypassing File Upload Restrictions:
-  * [ ] https://www.exploit-db.com/docs/english/45074-file-upload-restrictions-bypass.pdf
-  * [ ] http://www.securityidiots.com/Web-Pentest/hacking-website-by-shell-uploading.html
-  * [ ] https://www.owasp.org/index.php/Unrestricted_File_Upload
-  * [ ] Popcorn machine from HackTheBox
-  * [ ] Vault machine from HackTheBox
-  * [ ] [[Paper] File Upload Restrictions
-        Bypass](https://www.exploit-db.com/docs/english/45074-file-upload-restrictions-bypass.pdf)
-  * [ ] [Shell the web - Methods of a
-        Ninja](http://www.securityidiots.com/Web-Pentest/hacking-website-by-shell-uploading.html)
-  * [ ] [Unrestricted File
-        Upload](https://www.owasp.org/index.php/Unrestricted_File_Upload)
-  * [ ] [Atlassian Crowd Pre-auth
-        RCE](https://www.corben.io/atlassian-crowd-rce/)
-  * [ ] [Popcorn machine from
-        HackTheBox](https://www.youtube.com/watch?v=NMGsnPSm8iw)
-  * [ ] [Vault machine from
-        HackTheBox](https://www.youtube.com/watch?v=LfbwlPxToBc)
-
-
-## WebSocket Insecurity
-
-* [ ] [Introduction to
-        WebSockets](https://portswigger.net/web-security/websockets)
-* [ ] [[Video] Hacking with Websocket -
-        BlackHat](https://www.youtube.com/watch?v=-ALjHUqSz_Y)
-* [ ] [Remote Hardware takeover via Websocket
-        Hijacking](https://www.netsparker.com/blog/web-security/remote-hardware-takeover-via-vulnerable-admin-software/)
-* [ ] [Cross-Site WebSocket Hijacking to full Session
-        Compromise](https://www.notsosecure.com/how-cross-site-websocket-hijacking-could-lead-to-full-session-compromise/)
-
-
-## Source Code Audit
-
-  * [ ] [Introduction to Code Review
-        [PentesterLab]](https://pentesterlab.com/exercises/codereview/course)
-  * [ ] [Static code analysis
-        writeups](https://shells.systems/category/static-code-analysis/)
-  * [ ] [TrendMicro - Secure Coding
-        Dojo](https://trendmicro.github.io/SecureCodingDojo/codereview101/)
-  * [ ] [Bug Hunting with Static Code Analysis
-        [Video]](https://www.youtube.com/watch?v=Sb011qfbMkQ)
-  * [ ] [Shopify Remote Code Execution -
-        Hackerone](https://prakhar.prasad.pro/blog/shopify-remote-code-execution/)
-  * [ ] [Finding vulnerabilities in source code (
-        APS.NET)](https://hydrasky.com/network-security/finding-vulnerabilities-in-source-code-aps-net/)
-  * [ ] [A deep dive into ASP.NET
-        Deserialization](https://medium.com/@swapneildash/deep-dive-into-net-viewstate-deserialization-and-its-exploitation-54bf5b788817)
-  * [ ] [Writeups by mr\_me](https://srcincite.io/blog/)
-
-
-## PHP Type Juggling:
-  * [ ] https://www.owasp.org/images/6/6b/PHPMagicTricks-TypeJuggling.pdf
-  * [ ] https://medium.com/@Q2hpY2tlblB3bnk/php-type-juggling-c34a10630b10
-  * [ ] https://foxglovesecurity.com/2017/02/07/type-juggling-and-php-object-injection-and-sqli-oh-my/
-  * [ ] https://www.netsparker.com/blog/web-security/php-type-juggling-vulnerabilities/
-  * [ ] http://turbochaos.blogspot.com/2013/08/exploiting-exotic-bugs-php-type-juggling.html
-  * [ ] https://www.netsparker.com/blog/web-security/type-juggling-authentication-bypass-cms-made-simple/
-  * [ ] https://www.php.net/manual/en/types.comparisons.php
-  * [ ] https://github.com/spaze/hashes
-  * [ ] https://www.whitehatsec.com/blog/magic-hashes/
-  * [ ] Falafel machine from HackTheBox
-  * [ ] [OWASP - PHPMagicTricks
-        TypeJuggling](https://owasp.org/www-pdf-archive/PHPMagicTricks-TypeJuggling.pdf)
-  * [ ] [PHP Type Juggling -
-        Introduction](https://medium.com/@Q2hpY2tlblB3bnk/php-type-juggling-c34a10630b10)
-  * [ ] [Type Juggling, PHP Object Injection,
-        SQLi](https://foxglovesecurity.com/2017/02/07/type-juggling-and-php-object-injection-and-sqli-oh-my/)
-  * [ ] [Writing Exploits For PHP Type
-        Juggling](http://turbochaos.blogspot.com/2013/08/exploiting-exotic-bugs-php-type-juggling.html)
-  * [ ] [Type Juggling Authentication Bypass Vulnerability in CMS Made
-        Simple](https://www.netsparker.com/blog/web-security/type-juggling-authentication-bypass-cms-made-simple/)
-  * [ ] [PHP Magic
-        Hashes](https://www.whitehatsec.com/blog/magic-hashes/)
-  * [ ] [Detailed Explanation of PHP Type Juggling
-        Vulnerabilities](https://www.netsparker.com/blog/web-security/php-type-juggling-vulnerabilities/)
-  * [ ] [[Video] PHP Type Juggling Vulnerabilities,
-        Netsparker](https://www.youtube.com/watch?v=ASYuK01H3Po)
-  * [ ] [[Video] Falafel machine from
-        HackTheBox](https://www.youtube.com/watch?v=CUbWpteTfio)
-
-
-## JavaScript Injection:
-  * [ ] https://ckarande.gitbooks.io/owasp-nodegoat-tutorial/content/tutorial/a1_-_server_side_js_injection.html
-  * [ ] https://capacitorset.github.io/mathjs/
-  * [ ] [Server Side JS
-        Injection](https://ckarande.gitbooks.io/owasp-nodegoat-tutorial/content/tutorial/a1_-_server_side_js_injection.html)
-  * [ ] [Remote Code Execution in
-        math.js](https://capacitorset.github.io/mathjs/)
-  * [ ] [Arbitrary code execution in
-        fast-redact](https://itnext.io/how-i-exploited-a-remote-code-execution-vulnerability-in-fast-redact-9e69fa35572f)
-  * [ ] [NVIDIA GeForce Experience OS Command Injection -
-        CVE-2019-5678](https://rhinosecuritylabs.com/application-security/nvidia-rce-cve-2019-5678/)
-  * [ ] [SetTimeout and SetInterval use eval therefore are
-        evil](https://idiallo.com/javascript/settimeout-and-setinterval-and-setevil)
-  * [ ] [Pentesting Node.js Application : Nodejs Application
-        Security](https://www.websecgeeks.com/2017/04/pentesting-nodejs-application-nodejs.html)
-  * [ ] [NodeJS remote debugging with
-        vscode](https://maikthulhu.github.io/2019-05-17-remote-debugging-node-vscode/)
-  * [ ] [Escape NodeJS
-        Sandboxes](https://blog.netspi.com/escape-nodejs-sandboxes/)
-
-
-## NodeJS:
-  * [ ] https://maikthulhu.github.io/2019-05-17-remote-debugging-node-vscode/
-  * [ ] https://github.com/ajinabraham/Node.Js-Security-Course
-  * [ ] https://www.acunetix.com/blog/web-security-zone/deserialization-vulnerabilities-attacking-deserialization-in-js/
-  * [ ] https://www.yeahhub.com/nodejs-deserialization-attack-detailed-tutorial-2018/
-  * [ ] Celestial machine from HackTheBox
-
-
-## SQLi:
-  * [ ] [RCE with SQL Injection -
-        MSSQL](https://medium.com/@notsoshant/a-not-so-blind-rce-with-sql-injection-13838026331e)
-  * [ ] [SQL Injection to LFI to RCE -
-        MySQL](https://medium.com/bugbountywriteup/sql-injection-to-lfi-to-rce-536bed29a862)
-  * [ ] [From SQLi to SHELL (I and II) -
-        PentesterLab](https://pentesterlab.com/exercises/from_sqli_to_shell_II/course)
-  * [ ] [Pre-Auth Takeover of OXID
-        eShops](https://blog.ripstech.com/2019/oxid-esales-shop-software/)
-  * [ ] [Blind SQL
-        Injection](https://www.acunetix.com/websitesecurity/blind-sql-injection/)
-  * [ ] [[Paper] PostgreSQL
-        Injection](https://www.infigo.hr/files/INFIGO-TD-2009-04_PostgreSQL_injection_ENG.pdf)
-  * [ ] [Having Fun With
-        PostgreSQL](http://www.leidecker.info/pgshell/Having_Fun_With_PostgreSQL.txt)
-  * [ ] [Blind Postgresql Sql Injection
-        Tutorial](https://dotcppfile.wordpress.com/2014/07/12/blind-postgresql-sql-injection-tutorial/)
-  * [ ] [SQL Injection Cheat Sheet -
-        PentestMonkey](http://pentestmonkey.net/category/cheat-sheet/sql-injection)
-  * [ ] [SQL Injection Cheat Sheet -
-        PayloadAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SQL%20Injection)
-  * [ ] [Exploiting H2 SQL injection to
-        RCE](https://blog.ripstech.com/2019/dotcms515-sqli-to-rce/) \
-  * [ ] https://pentesterlab.com/exercises/from_sqli_to_shell/course
-  * [ ] https://www.acunetix.com/websitesecurity/blind-sql-injection/
-
-
-## PostgreSQL
-  * [ ] http://pentestmonkey.net/cheat-sheet/sql-injection/postgres-sql-injection-cheat-sheet
-  * [ ] http://www.leidecker.info/pgshell/Having_Fun_With_PostgreSQL.txt
-  * [ ] https://www.exploit-db.com/papers/13084
-  * [ ] http://www.postgresqltutorial.com/postgresql-string-functions/
-  * [ ] https://www.linuxtopia.org/online_books/database_guides/Practical_PostgreSQL_database/c7547_002.htm
-  * [ ] https://www.infigo.hr/files/INFIGO-TD-2009-04_PostgreSQL_injection_ENG.pdf
-  * [ ] https://dotcppfile.wordpress.com/2014/07/12/blind-postgresql-sql-injection-tutorial/
-
-
-## XML External Entity (XXE) Attack
-
-* [ ] [A Deep Dive into XXE
-        Injection](https://www.synack.com/blog/a-deep-dive-into-xxe-injection/)
-* [ ] [From XXE to RCE: Pwn2Win CTF 2018
-        Writeup](https://bookgin.tw/2018/12/04/from-xxe-to-rce-pwn2win-ctf-2018-writeup/)
-* [ ] [Blind XXE to
-        RCE](https://www.ambionics.io/blog/oracle-peoplesoft-xxe-to-rce)
-* [ ] [Apache Flex BlazeDS XXE
-        Vulnerabilty](https://codewhitesec.blogspot.com/2015/08/cve-2015-3269-apache-flex-blazeds-xxe.html)
-* [ ] [WebLogic EJBTaglibDescriptor
-        XXE](https://medium.com/@knownsec404team/weblogic-ejbtaglibdescriptor-xxe-vulnerability-analysis-cve-2019-2888-bd649f5fcfa6)
-
-
-## Server Side Template Injection (SSTI)
-
-* [ ] [[Portswigger Research] Server Side Template
-        Injection](https://portswigger.net/research/server-side-template-injection)
-* [ ] [[Video] SSTI : RCE For The Modern Web App -
-        albinowax](https://www.youtube.com/watch?v=3cT0uE7Y87s)
-* [ ] [Server Side Template
-        Injection](https://medium.com/server-side-template-injection/server-side-template-injection-faf88d0c7f34)
-* [ ] [Jinja2 template injection filter
-        bypasses](https://0day.work/jinja2-template-injection-filter-bypasses/)
-* [ ] [Exploitation of Server Side Template Injection with Craft CMS
-        plugin SEOmatic
-        \<=3.1.3](http://ha.cker.info/exploitation-of-server-side-template-injection-with-craft-cms-plguin-seomatic/)
-
-## Long Readings:
-  * [ ] Use of Deserialization in .NET Framework Methods and Classes. https://www.nccgroup.trust/globalassets/our-research/uk/images/whitepaper-new.pdf
-  * [ ] https://www.blackhat.com/docs/us-17/thursday/us-17-Munoz-Friday-The-13th-JSON-Attacks-wp.pdf
-
-
-## Password Reset Vulnerability
-* [ ] [Testing Password rest
-        functionalities](http://imranparay.blogspot.com/2018/09/testing-password-reset-functionalities.html)
-* [ ] [OWASP - Forgot Password
-        Cheatsheet](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html)
-* [ ] [How we hacked multiple user accounts using weak reset tokens
-        for
-        passwords](https://blog.appsecco.com/mass-account-pwning-or-how-we-hacked-multiple-user-accounts-using-weak-reset-tokens-for-passwords-c2d6c0831377)
-
-
-# OSWE Lab Machine Based
-
-#### Authentication Bypass to RCE
-
-* [ ] [ATutor 2.2.1 Authentication
-        Bypass](https://rebraws.github.io/ATutorAuthBypass/)
-* [ ] [ATutor LMS password\_reminder TOCTOU Authentication
-        Bypass](https://srcincite.io/advisories/src-2016-0009/)
-* [ ] [ATutor 2.2.1 - Directory Traversal / Remote Code
-        Execution](https://www.exploit-db.com/exploits/39639)
-* [ ] [Cubecart Admin Authentication
-        Bypass](https://blog.ripstech.com/2018/cubecart-admin-authentication-bypass/)
-* [ ] [Trendmicro smart protection bypass to
-        RCE](https://underdefense.com/n-day-exploit-development-and-upgrade-to-rce/)
-
-
-#### XSS to RCE
-* [ ] [AtMail Email Server Appliance 6.4 - Persistent Cross-Site
-        Scripting](https://www.exploit-db.com/exploits/20009)
-* [ ] [Chaining XSS, CSRF to achieve
-        RCE](https://rhinosecuritylabs.com/application-security/labkey-server-vulnerabilities-to-rce/)
-* [ ] [Code analysis to gaining
-        RCE](https://sarthaksaini.com/2019/awae/xss-rce.html)
-* [ ] [Magento 2.3.1: Unauthenticated Stored XSS to
-        RCE](https://blog.ripstech.com/2019/magento-rce-via-xss/)
-* [ ] [Mybb 18.20 From Stored XSS to
-        RCE](https://medium.com/@knownsec404team/the-analysis-of-mybb-18-20-from-stored-xss-to-rce-7234d7cc0e72)
-
-## Added from other repositories
-
-Selected from [snoopysecurity/OSWE-Prep](https://github.com/snoopysecurity/OSWE-Prep) and
-[saunders-jake/oswe-resources](https://github.com/saunders-jake/oswe-resources).
-
-* [ ] [PostgreSQL SQL injection](https://pulsesecurity.co.nz/articles/postgres-sqli)
-* [ ] [Testing and exploiting Java deserialization](https://afinepl.medium.com/testing-and-exploiting-java-deserialization-in-2021-e762f3e43ca2)
-* [ ] [Understanding PHP object injection](https://securitycafe.ro/2015/01/05/understanding-php-object-injection/)
-* [ ] [[Video] Attacking .NET deserialization - Alvaro Muñoz](https://www.youtube.com/watch?v=eDfGpu3iE4Q)
-* [ ] [Second-order SQL injection with Burp and sqlmap tamper](https://pentest.blog/exploiting-second-order-sqli-flaws-by-using-burp-custom-sqlmap-tamper/) (background only)
-* [ ] [Testing horizontal and vertical authorization](https://pentest.blog/how-to-test-horizontal-vertical-authorization-issues-in-web-application/)
-* [ ] [Hacker101: source code review](https://www.hacker101.com/sessions/source_review.html)
+## XXE, SSTI and SSRF
+- [A deep dive into XXE](https://www.synack.com/blog/a-deep-dive-into-xxe-injection/)
+- [PortSwigger: XXE](https://portswigger.net/web-security/xxe)
+- [PortSwigger research: template injection](https://portswigger.net/research/server-side-template-injection)
+- [Video: template injection, albinowax](https://www.youtube.com/watch?v=3cT0uE7Y87s)
+- [Jinja2 filter bypasses](https://0day.work/jinja2-template-injection-filter-bypasses/)
+- [PortSwigger: SSRF](https://portswigger.net/web-security/ssrf)
