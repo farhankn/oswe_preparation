@@ -1,14 +1,11 @@
-# oswe_preparation
-
 # Advanced Web Attacks & Exploitation
 
-All efforts for the AWAE course and preparation for the Offensive Security Web Expert (OSWE) exam.
+Based largely on [M507/AWAE-Preparation](https://github.com/M507/AWAE-Preparation). See [CREDITS.md](CREDITS.md).
 
 ## To Read
 
 ## Cross-Site Scripting:
   * [ ] https://xhr.spec.whatwg.org/
-
 
 
 ## Session Hijacking
@@ -49,8 +46,7 @@ All efforts for the AWAE course and preparation for the Offensive Security Web E
         HackTheBox](https://www.youtube.com/watch?v=LfbwlPxToBc)
 
 
-
-## Websocekts InSecurity
+## WebSocket Insecurity
 
 * [ ] [Introduction to
         WebSockets](https://portswigger.net/web-security/websockets)
@@ -60,8 +56,6 @@ All efforts for the AWAE course and preparation for the Offensive Security Web E
         Hijacking](https://www.netsparker.com/blog/web-security/remote-hardware-takeover-via-vulnerable-admin-software/)
 * [ ] [Cross-Site WebSocket Hijacking to full Session
         Compromise](https://www.notsosecure.com/how-cross-site-websocket-hijacking-could-lead-to-full-session-compromise/)
-
-
 
 
 ## Source Code Audit
@@ -114,9 +108,6 @@ All efforts for the AWAE course and preparation for the Offensive Security Web E
         HackTheBox](https://www.youtube.com/watch?v=CUbWpteTfio)
 
 
-
-
-
 ## JavaScript Injection:
   * [ ] https://ckarande.gitbooks.io/owasp-nodegoat-tutorial/content/tutorial/a1_-_server_side_js_injection.html
   * [ ] https://capacitorset.github.io/mathjs/
@@ -138,14 +129,12 @@ All efforts for the AWAE course and preparation for the Offensive Security Web E
         Sandboxes](https://blog.netspi.com/escape-nodejs-sandboxes/)
 
 
-
 ## NodeJS:
   * [ ] https://maikthulhu.github.io/2019-05-17-remote-debugging-node-vscode/
   * [ ] https://github.com/ajinabraham/Node.Js-Security-Course
   * [ ] https://www.acunetix.com/blog/web-security-zone/deserialization-vulnerabilities-attacking-deserialization-in-js/
   * [ ] https://www.yeahhub.com/nodejs-deserialization-attack-detailed-tutorial-2018/
   * [ ] Celestial machine from HackTheBox
-
 
 
 ## SQLi:
@@ -175,7 +164,6 @@ All efforts for the AWAE course and preparation for the Offensive Security Web E
   * [ ] https://www.acunetix.com/websitesecurity/blind-sql-injection/
 
 
-
 ## PostgreSQL
   * [ ] http://pentestmonkey.net/cheat-sheet/sql-injection/postgres-sql-injection-cheat-sheet
   * [ ] http://www.leidecker.info/pgshell/Having_Fun_With_PostgreSQL.txt
@@ -184,7 +172,6 @@ All efforts for the AWAE course and preparation for the Offensive Security Web E
   * [ ] https://www.linuxtopia.org/online_books/database_guides/Practical_PostgreSQL_database/c7547_002.htm
   * [ ] https://www.infigo.hr/files/INFIGO-TD-2009-04_PostgreSQL_injection_ENG.pdf
   * [ ] https://dotcppfile.wordpress.com/2014/07/12/blind-postgresql-sql-injection-tutorial/
-
 
 
 ## XML External Entity (XXE) Attack
@@ -230,8 +217,6 @@ All efforts for the AWAE course and preparation for the Offensive Security Web E
         passwords](https://blog.appsecco.com/mass-account-pwning-or-how-we-hacked-multiple-user-accounts-using-weak-reset-tokens-for-passwords-c2d6c0831377)
 
 
-
-
 # OSWE Lab Machine Based
 
 #### Authentication Bypass to RCE
@@ -259,3 +244,16 @@ All efforts for the AWAE course and preparation for the Offensive Security Web E
         RCE](https://blog.ripstech.com/2019/magento-rce-via-xss/)
 * [ ] [Mybb 18.20 From Stored XSS to
         RCE](https://medium.com/@knownsec404team/the-analysis-of-mybb-18-20-from-stored-xss-to-rce-7234d7cc0e72)
+
+## Added from other repositories
+
+Selected from [snoopysecurity/OSWE-Prep](https://github.com/snoopysecurity/OSWE-Prep) and
+[saunders-jake/oswe-resources](https://github.com/saunders-jake/oswe-resources).
+
+* [ ] [PostgreSQL SQL injection](https://pulsesecurity.co.nz/articles/postgres-sqli)
+* [ ] [Testing and exploiting Java deserialization](https://afinepl.medium.com/testing-and-exploiting-java-deserialization-in-2021-e762f3e43ca2)
+* [ ] [Understanding PHP object injection](https://securitycafe.ro/2015/01/05/understanding-php-object-injection/)
+* [ ] [[Video] Attacking .NET deserialization - Alvaro Muñoz](https://www.youtube.com/watch?v=eDfGpu3iE4Q)
+* [ ] [Second-order SQL injection with Burp and sqlmap tamper](https://pentest.blog/exploiting-second-order-sqli-flaws-by-using-burp-custom-sqlmap-tamper/) (background only)
+* [ ] [Testing horizontal and vertical authorization](https://pentest.blog/how-to-test-horizontal-vertical-authorization-issues-in-web-application/)
+* [ ] [Hacker101: source code review](https://www.hacker101.com/sessions/source_review.html)
