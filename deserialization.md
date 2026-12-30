@@ -6,7 +6,7 @@
 * [ ] [[Paper] Deserialization
         Vulnerability](https://www.exploit-db.com/docs/english/44756-deserialization-vulnerability.pdf)
 * [ ] [Serialization : A Big
-        Threat](https://klezvirus.github.io/The_Big_Problem_of_Serialisation/)
+        Threat](https://klezvirus.github.io/posts/Serialization-A-hidden-threat/)
 * [ ] ##### JAVA Deserialization
 
     * [ ] [Understanding & practicing java deserialization

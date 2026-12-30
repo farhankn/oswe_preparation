@@ -35,6 +35,15 @@ and the OSWE exam, merged from community resources. See [CREDITS.md](CREDITS.md)
 **5. Exam readiness**
 - Go through the checklist below
 
+## Exam strategy
+
+From [z-r0crypt](https://z-r0crypt.github.io/posts/2020-01-22-oswe-awae-prep/), who reports passing in 2020:
+
+- Finding bugs means reading code, so get fast at PHP, Java and .NET before registering.
+- Every exploit should run from unauthenticated to RCE in one script.
+- Do each lab machine twice: once to understand it, once to automate it.
+- Plan to sleep during the exam.
+
 ## Exam checklist
 
 Advice drawn from [computer-engineer](https://github.com/computer-engineer/WhiteboxPentest) and [wetw0rk](https://github.com/wetw0rk/AWAE-PREP).

@@ -53,6 +53,20 @@ and 85 of 100 points to pass. Confirm these in the guide before booking.
 | Static search | [Semgrep](https://github.com/semgrep/semgrep) (practice only; check the exam guide for allowed tools) |
 | Testing methodology | [OWASP WSTG](https://github.com/OWASP/wstg) |
 
+## Further practice and reading
+
+| Resource | Use |
+|---|---|
+| [247CTF](https://247ctf.com/) and [websec.fr](https://websec.fr/) | Web challenges, including type juggling and deserialization |
+| [Vulnerable-nodejs](https://github.com/xuezzou/Vulnerable-nodejs) | Node.js practice |
+| [JavaDeserH2HC](https://github.com/joaomatosf/JavaDeserH2HC) | Java deserialization examples |
+| [SerialBrute](https://github.com/NickstaDB/SerialBrute) | Trying gadget chains in lab targets |
+| [JADX](https://github.com/skylot/jadx) | Java / APK decompiler |
+| [hansesecure: From AWAE to OSWE](https://hansesecure.de/2019/08/from-awae-to-oswe-the-preperation-guide/?lang=en) | Preparation guide |
+| [21y4d: OSWE exam review](https://forum.hackthebox.eu/discussion/2646/oswe-exam-review-2020-notes-gifts-inside) | Exam notes (2020) |
+| [Sonar blog](https://www.sonarsource.com/blog/) | Code audit write-ups, successor to the RIPS blog |
+| [Video playlist](https://www.youtube.com/watch?v=Xfbu-pQ1tIc&list=PLwvifWoWyqwqkmJ3ieTG6uXUSuid95L33) | Listed by z-r0crypt |
+
 ## Suggested 12-week plan
 
 A suggestion to adapt, not an official schedule.
