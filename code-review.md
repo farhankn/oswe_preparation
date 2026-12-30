@@ -31,6 +31,20 @@ rewritten here. The sink table is a starting point, not a complete list.
 - **JavaScript:** recursive merge or path-set helpers (prototype pollution), DOM sinks such as `innerHTML`.
 - **Access control:** object IDs taken from the request (IDOR), permissive CORS, missing CSRF tokens.
 
+## Search patterns
+
+Starting points for `grep -rnE`, informed by
+[jorgectf's notes](https://jorgectf.gitbook.io/awae-oswe-preparation-resources/). Expect false positives.
+
+```bash
+# Java deserialization
+grep -rnE 'readObject|XMLDecoder|XStream|fromXML|enableDefaultTyping|@JsonTypeInfo' .
+# .NET deserialization
+grep -rnE '(Binary|ObjectState|Los|Soap)Formatter|TypeNameHandling|SimpleTypeResolver|XmlSerializer' .
+# PHP deserialization and loose comparison
+grep -rnE 'unserialize\(|phar://|strcmp\(.*==[^=]|md5\(.*==[^=]' --include='*.php' .
+```
+
 ## Query logging
 
 | Database | Setting |

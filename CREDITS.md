@@ -25,13 +25,21 @@ Repositories checked on 2026-12-30.
 | [timip/OSWE](https://github.com/timip/OSWE) | timip | Per-module references | None found |
 | [piyush-saurabh/oswe](https://github.com/piyush-saurabh/oswe) | piyush-saurabh | JavaScript notes | None found |
 
+## Added tools and practice apps
+
+Linked from [resources.md](resources.md), each owned by its repository's authors:
+bmdyy, WebGoat, juice-shop, digininja, adeyosemanputra, globocom, agarwal-prakhar, NickstaDB,
+frohoff, pwntester, ambionics, icsharpcode, dnSpyEx, java-decompiler, semgrep and OWASP.
+
 ## Articles and other pages
 
-These could not be opened when the guide was updated, so they are linked but not reviewed.
+| Page | Used for |
+|---|---|
+| [z-r0crypt: OSWE/AWAE Preparation](https://z-r0crypt.github.io/posts/2020-01-22-oswe-awae-prep/) | Exam strategy, further reading (updated June 2025) |
+| [jorgectf: AWAE/OSWE preparation resources](https://jorgectf.gitbook.io/awae-oswe-preparation-resources/) | Search patterns, practice targets, tools |
+| [klezvirus: HTB and VulnHub review](https://klezvirus.github.io/posts/HTB-Vulnhub-Review/) | Machine notes in vulhub-htb-machines.md |
 
-- [z-r0crypt: OSWE/AWAE Preparation](https://z-r0crypt.github.io/blog/2020/01/22/oswe/awae-preparation/)
-- [Cyber Dragon: OSWE cheat sheet](https://cyber-dragon.nl/2020/06/10/oswe-cheat-sheet/)
-- [jorgectf: AWAE/OSWE preparation resources](https://jorgectf.gitbook.io/awae-oswe-preparation-resources/)
-- [klezvirus: HTB and VulnHub, an OSWE approach](https://klezvirus.github.io/Misc/HTB-VH-OSWE/) (source of the machine notes)
+A Cyber Dragon OSWE cheat sheet by V1s3r1on is often cited. It was removed here because on
+2026-12-30 its address redirected to an unrelated domain.
 
 Spotted a missing or wrong credit? Open an issue.

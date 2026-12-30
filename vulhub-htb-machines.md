@@ -1,4 +1,4 @@
-Notes from [klezvirus: HTB and VulnHub, an OSWE approach](https://klezvirus.github.io/Misc/HTB-VH-OSWE/).
+Notes from [klezvirus: HTB and VulnHub, an OSWE approach](https://klezvirus.github.io/posts/HTB-Vulnhub-Review/).
 
 # HTB
 

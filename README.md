@@ -13,6 +13,7 @@ and the OSWE exam, merged from community resources. See [CREDITS.md](CREDITS.md)
 | [code-review.md](code-review.md) | White-box review workflow and sinks |
 | [code-snippets.md](code-snippets.md) | Exploit scripts and shell handling |
 | [practice-labs.md](practice-labs.md) | Vulnerable apps, VMs and exploit references |
+| [resources.md](resources.md) | Official links, topic labs, tools and a 12-week plan |
 | [vulhub-htb-machines.md](vulhub-htb-machines.md) | HackTheBox and VulnHub notes |
 
 ## Study path
@@ -33,6 +34,15 @@ and the OSWE exam, merged from community resources. See [CREDITS.md](CREDITS.md)
 
 **5. Exam readiness**
 - Go through the checklist below
+
+## Exam strategy
+
+From [z-r0crypt](https://z-r0crypt.github.io/posts/2020-01-22-oswe-awae-prep/), who reports passing in 2020:
+
+- Finding bugs means reading code, so get fast at PHP, Java and .NET before registering.
+- Every exploit should run from unauthenticated to RCE in one script.
+- Do each lab machine twice: once to understand it, once to automate it.
+- Plan to sleep during the exam.
 
 ## Exam checklist
 
